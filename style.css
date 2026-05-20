@@ -1,0 +1,105 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  max-width: 600px;
+  margin: 30px auto;
+  padding: 20px;
+  color: #1b2845;
+}
+
+h1 {
+  margin-bottom: 24px;
+}
+
+#form-task {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+#campo-task {
+  flex: 1;
+  padding: 10px;
+  font-size: 16px;
+  font-family: inherit;
+}
+
+
+
+.errore {
+  color: #c23b3b;
+  min-height: 20px;
+  margin-bottom: 12px;
+}
+
+.filtri {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.filtri button.attivo {
+  background: #1b2845;
+  color: #ffffff;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+/* Aggiungi qui le tue regole CSS per:
+   - testo barrato sui task completati
+   - eventuali stati visivi
+*/
+
+.completato-testo {
+  text-decoration: line-through;
+  color: #8a94a6;
+}
+
+
+button {
+  padding: 10px 20px;
+  cursor: pointer;
+  font-family: inherit;
+  border: 1px solid #ddd; /* Un leggero bordo grigio di base per i filtri */
+  border-radius: 6px;     /* un po di bordo arrotondato */
+  background-color: #f8f9fa; /* sfondino chiaro per i bottoni filtri */
+  transition: all 0.2s ease; /* aggiunta un pelo di transition */
+}
+
+
+.btn-elimina {
+  margin-left: auto; /* bttone tutto a destra */
+  color: #c23b3b;           /* testo rosso */
+  border: 1px solid #c23b3b;/* bordo rosso */
+  background-color: #ffffff;/* sfondino bianco */
+  border-radius: 6px;       /* un po di bordo arrotondato*/
+  padding: 4px 10px;        /* lunghezza e larghezza del bottone minimali */
+}
+
+
+.btn-elimina:hover {
+  background-color: #c23b3b;/* sfondino rosso in hover */
+  color: #ffffff;           /* testo bianco in hover */
+}
+
+
+.filtri button.attivo {
+  background: #1b2845; /* background del button attivo */
+  color: #ffffff;/* colore del button attivo */
+  border-color: #1b2845; /* bordino del button attivo */
+}
+
